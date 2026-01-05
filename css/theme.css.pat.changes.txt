@@ -1,0 +1,1 @@
+(temporary record of changes) Updated page-container/page-container2 padding-left, header-left offsets, .menu-sidebar and .menu-sidebar2 widths to 200px, adjusted off-canvas right/left offsets from -240px to -200px, and header4 setting-dropdown left to -200px.
